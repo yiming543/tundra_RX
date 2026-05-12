@@ -1,26 +1,6 @@
 {
-    "version": "1.8",
+    "version": "1.9",
     "importedFrom": "./",
-    "configurations": [
-        {
-            "name": "default",
-            "id": "conf1",
-            "device": "PIC16F1936",
-            "imageType": "application",
-            "imagePath": "./out/TY1475_HIGH_R_V03/default.elf",
-            "toolProperties": "default-tool",
-            "tool": "pk4hybrid",
-            "packs": [
-                {
-                    "name": "PIC12-16F1xxx_DFP",
-                    "vendor": "Microchip",
-                    "version": "1.2.63"
-                }
-            ],
-            "fileSet": "Project files",
-            "toolchain": "default-XC8"
-        }
-    ],
     "propertyGroups": [
         {
             "name": "default-XC8",
@@ -187,6 +167,27 @@
                 "*.mc3"
             ],
             "encoding": "UTF-8"
+        }
+    ],
+    "configurations": [
+        {
+            "name": "default",
+            "id": "conf1",
+            "device": "PIC16F1936",
+            "imageType": "application",
+            "imagePath": "./out/TY1475_HIGH_R_V03/default.elf",
+            "toolProperties": "default-tool",
+            "tool": "pk4hybrid",
+            "packs": [
+                {
+                    "name": "PIC12-16F1xxx_DFP",
+                    "vendor": "Microchip",
+                    "version": "1.2.63"
+                }
+            ],
+            "fileSet": "Project files",
+            "toolchain": "default-XC8",
+            "includeLegacyMacros": true
         }
     ]
 }
